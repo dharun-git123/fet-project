@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PETHOUSE - Adopt a Pet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🐾 PETHOUSE</h1>
+    <p>Find your new best friend</p>
+  </header>
+
+  <section class="pets">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=400" alt="Dog">
+      <h3>Bruno - Dog</h3>
+      <p>Friendly and playful, 2 years old</p>
+      <button onclick="selectPet('Bruno')">Adopt Bruno</button>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400" alt="Cat">
+      <h3>Milo - Cat</h3>
+      <p>Calm and cute, 1 year old</p>
+      <button onclick="selectPet('Milo')">Adopt Milo</button>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400" alt="Rabbit">
+      <h3>Bunny - Rabbit</h3>
+      <p>Soft and active, 6 months old</p>
+      <button onclick="selectPet('Bunny')">Adopt Bunny</button>
+    </div>
+  </section>
+
+  <section class="form-section">
+    <h2>Adoption Form</h2>
+    <form id="adoptionForm">
+      <input type="text" id="petName" placeholder="Pet Name" readonly>
+      <input type="text" id="fullName" placeholder="Your Full Name">
+      <input type="email" id="email" placeholder="Your Email">
+      <input type="text" id="phone" placeholder="10-digit Phone Number">
+      <textarea id="reason" placeholder="Why do you want to adopt?"></textarea>
+      <button type="submit">Submit Request</button>
+      <p id="formMessage"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
